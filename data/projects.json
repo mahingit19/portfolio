@@ -1,0 +1,35 @@
+{
+  "projects": [
+    {
+      "title": "SaaS Dashboard",
+      "description": "Responsive admin dashboard with charts and auth.",
+      "image": "https://picsum.photos/seed/dashboard/900/600",
+      "link": "https://example.com",
+      "tags": [
+        "Frontend",
+        "Bootstrap",
+        "jQuery"
+      ]
+    },
+    {
+      "title": "E\u2011commerce Backend (PHP)",
+      "description": "Order processing API + MySQL with JWT auth.",
+      "image": "https://picsum.photos/seed/shop/900/600",
+      "link": "https://example.com",
+      "tags": [
+        "PHP",
+        "API"
+      ]
+    },
+    {
+      "title": "Portfolio Template",
+      "description": "This site \u2014 clean, fast, and Github Pages\u2011ready.",
+      "image": "https://picsum.photos/seed/portfolio/900/600",
+      "link": "#",
+      "tags": [
+        "Frontend",
+        "Bootstrap"
+      ]
+    }
+  ]
+}
